@@ -42,7 +42,7 @@ print(type(a))
 print(type(first_name))
 print(type(is_married))
 print(type("India"))
-
+print(type('abc'))
 
 print(len(first_name))
 # print(len(is_married))   --> It has TypeError: object of type 'bool' has no len() error because the len() function is not applicable to boolean values.
